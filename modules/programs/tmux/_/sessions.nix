@@ -98,6 +98,21 @@
   }
 
   {
+    name = "acely";
+    session_name = "🎾 Acely";
+    start_directory = "$HOME/Workspace/acely";
+    windows = [
+      {
+        window_name = "🎾 Acely";
+        layout = "tiled";
+        panes = [
+          "clear"
+        ];
+      }
+    ];
+  }
+
+  {
     name = "aiWorkspace";
     session_name = "🤖 AI Workspace";
     start_directory = "$HOME/Workspace/ai-workspace";

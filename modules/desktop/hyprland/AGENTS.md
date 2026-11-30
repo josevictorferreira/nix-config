@@ -11,7 +11,6 @@ hyprland/
 ├── default.nix         # Aggregate/enable wiring
 ├── hypr.nix            # Compositor: programs.hyprland + assets/hypr materialization
 ├── theme-switcher.nix  # jvf-theme-switch: deploys dark/light profile artifacts
-├── ags.nix             # AGS (Aylur's GTK Shell)
 ├── waybar.nix          # Status bar
 ├── rofi.nix            # App launcher
 ├── cava.nix            # Audio visualizer
@@ -29,7 +28,6 @@ hyprland/
     ├── hypr/           # Hyprland Lua config (see below)
     ├── rofi/           # .rasi themes
     ├── waybar/         # config + style.css
-    ├── ags/            # AGS modules
     ├── cava/           # shaders
     ├── fastfetch/      # json config
     ├── gtk3/           # settings.ini
@@ -98,7 +96,6 @@ reload re-reads the regenerated colours instead of a cached table.
 | **Theme colours for hypr** | `hypr.nix` (`mkHyprColorsLua` / `mkHyprColorsConf`) |
 | **Waybar modules** | `assets/waybar/config` |
 | **Rofi themes** | `assets/rofi/*.rasi` |
-| **AGS widgets** | `assets/ags/` |
 | **GTK/Qt theming** | `assets/gtk3/`, `assets/kvantum/` |
 | **New utility module** | `modules/desktop/hyprland/<name>.nix` |
 

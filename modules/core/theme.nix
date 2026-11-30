@@ -159,7 +159,6 @@ let
     hypr = "hypr";
     waybar = "waybar";
     rofi = "rofi";
-    ags = "ags";
     terminals = "terminals";
     gtk = "gtk";
     kvantum = "kvantum";

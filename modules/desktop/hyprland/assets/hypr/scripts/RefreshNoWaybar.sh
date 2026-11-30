@@ -18,8 +18,6 @@ for _prs in "${_ps[@]}"; do
     fi
 done
 
-ags -q
-
 ${SCRIPTSDIR}/WallustSwww.sh &
 
 sleep 1

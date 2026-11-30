@@ -50,7 +50,6 @@ in
         # Desktop environment
         desktop-hyprland
         desktop-hyprland-hypr
-        desktop-hyprland-ags
         desktop-hyprland-rofi
         desktop-hyprland-swaync
         desktop-hyprland-waybar

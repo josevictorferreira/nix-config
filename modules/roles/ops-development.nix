@@ -36,7 +36,7 @@ let
 
       config = {
         users.users."${cfg.username}".packages = [
-          pkgs.awscli
+          pkgs.awscli2
           pkgs.kubectl
           pkgs.kubernetes-helm
           pkgs.helmfile
@@ -62,7 +62,7 @@ let
 
       config = {
         users.users."${cfg.username}".packages = [
-          pkgs.awscli
+          pkgs.awscli2
           pkgs.kubectl
           pkgs.kubernetes-helm
           pkgs.helmfile

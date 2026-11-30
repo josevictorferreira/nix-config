@@ -16,9 +16,6 @@ local term = "kitty"
 -- hl.bind(mainMod .. " + " .. mainMod .. "_L", hl.dsp.exec_cmd("pkill rofi; rofi -show drun -modi drun,filebrowser,run,window"), { release = true })
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("pkill rofi; rofi -show drun -modi drun"), { description = "App launcher (rofi)" })
 
--- ags overview
-hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("pkill rofi || true && ags -t 'overview'"), { description = "Overview (ags)" })
-
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(term), { description = "Launch terminal" })
 hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd(scriptsDir .. "/ToggleYazi.sh"), { description = "Toggle yazi file manager" })
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(scriptsDir .. "/ToggleTodo.sh"), { description = "Edit Todo.md" })

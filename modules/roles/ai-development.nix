@@ -1,7 +1,7 @@
 # Aspect: roles-ai-development
 # AI tooling comes from the zeh-ai-tooling flake input: skills, agents,
 # commands, rules, MCP servers, plugins and the coding-agent installs
-# (claude-code, opencode, pi, gemini, command-code, hermes-agent) plus rtk,
+# (claude-code, opencode, pi, gemini, command-code, hermes-agent) plus
 # lsp-mcp and the prompt scripts. This aspect imports it, picks what to
 # enable, and maps its outputs (zeh.ai.home / zeh.ai.wrappers) onto jvf.home
 # and jvf.wrappers.
@@ -51,7 +51,6 @@ let
           };
 
           tools = {
-            rtk.enable = true;
             lsp-mcp.enable = true;
             prompt-enhancer.enable = true;
             rules-enforcer.enable = true;
