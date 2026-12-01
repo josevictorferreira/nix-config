@@ -108,7 +108,7 @@
 "disk#forest": {
 	"interval": 30,
 	//"format": "Disk    󰋊",
-	"path": "/",
+	"paths": ["/"],
 	//"format-alt-click": "click",
 	"format": "Disk 󰋊  {used}",
   "on-click-right": "baobab",

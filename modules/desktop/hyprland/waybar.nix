@@ -103,8 +103,10 @@ _: {
       };
 
       config = {
-        programs.waybar.enable = true;
-
+        # No `programs.waybar.enable`: it installs a systemd user unit wanted by
+        # graphical-session.target, which Hyprland >= 0.57 activates on its own.
+        # That unit would start a second bar (with a minimal PATH that breaks the
+        # custom modules) next to the one startup.lua launches.
         jvf.wrappers.users.${cfg.username}.programs.waybar = {
           packages = [
             pkgs.waybar
