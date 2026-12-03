@@ -369,11 +369,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796322779,
-        "narHash": "sha256-hpr8/Ih5BJApWLgwcG33AQd472aK+z23qEpAAItAmVw=",
+        "lastModified": 1796323210,
+        "narHash": "sha256-UZGwN9ej9/CvaN/C78azwUPvoXAIYylzoRpjx6qpR08=",
         "owner": "josevictorferreira",
         "repo": "zeh-ai-tooling",
-        "rev": "77043e4b9e0760c1da2dc9d41b40557adc24c7fb",
+        "rev": "1f691020b1d4783b13349a2f873bd76ea7045c49",
         "type": "github"
       },
       "original": {
