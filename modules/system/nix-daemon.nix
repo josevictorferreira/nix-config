@@ -65,7 +65,21 @@ let
       imports = [ mkNixDaemonOptions ];
 
       config = {
+        # Authenticate `github:` flake fetches (api.github.com) so updates
+        # aren't capped by the anonymous 60 req/h rate limit. netrc doesn't
+        # cover this: Nix's GitHub fetcher only reads `access-tokens`.
+        sops.secrets.github_token.owner = config.jvf.core.username;
+        sops.templates."nix-access-tokens.conf" = {
+          owner = config.jvf.core.username;
+          content = "access-tokens = github.com=${config.sops.placeholder.github_token}\n";
+        };
+
         nix = {
+          # `!include` (not `include`) silently skips the file if sops
+          # hasn't rendered it yet, e.g. on first boot.
+          extraOptions = ''
+            !include ${config.sops.templates."nix-access-tokens.conf".path}
+          '';
           settings = {
             experimental-features = cfg.experimentalFeatures;
             inherit (cfg) substituters;
