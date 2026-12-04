@@ -5,6 +5,12 @@
 -- a single `windowrule =` line are now named fields, so the 0.55-era "explicit
 -- `on` argument" quirk is gone.
 
+-- Android emulator (nix run .#android): keep it on workspace 3 without stealing focus.
+hl.window_rule({
+    name = "android-emulator",
+    match = { class = "^(Emulator)$" },
+    workspace = "3 silent",
+})
 -- Yazi file manager floating scratchpad
 hl.window_rule({
     name = "yazi-scratchpad",
