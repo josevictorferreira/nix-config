@@ -85,6 +85,7 @@ in
         hardware-openrgb
         hardware-moonlander
         hardware-ryzen-smu
+        hardware-cpu-cooler-display
 
         # Roles (pull programs/services/system deps transitively)
         roles-base
