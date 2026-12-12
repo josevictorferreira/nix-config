@@ -104,6 +104,8 @@ hl.config({
 
     render = {
         direct_scanout = false,
+        -- Outputs run 8-bit SDR; auto-HDR on fullscreen blanks the ultrawide.
+        cm_auto_hdr = 0,
     },
 
     cursor = {
