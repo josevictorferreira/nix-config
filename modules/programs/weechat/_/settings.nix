@@ -33,6 +33,8 @@
       };
       look = {
         mouse = "on";
+        # Discord rooms (bridged, tagged "(DC)") are ignored: no hotlist activity.
+        hotlist_add_conditions = "\${buffer.short_name} !* *(DC) && (\${away} || \${buffer.num_displayed} == 0 || \${info:relay_client_count,weechat,connected} > 0)";
         color_nick_offline = "yes";
         buffer_time_format = "\${253}%H\${245}%M";
         prefix_align = "none";
@@ -123,6 +125,8 @@
       };
     };
     buflist = {
+      # Discord rooms (bridged, tagged "(DC)") are ignored: never listed.
+      look.display_conditions = "\${buffer.hidden}==0 && \${buffer.short_name} !* *(DC)";
       format = {
         indent = "";
         # Section headers at column 0, rooms indented by bufcat; numbers would eat the 25-col bar.

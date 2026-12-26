@@ -18,6 +18,21 @@ _:
     };
   };
 
+  oci = {
+    cluster = "ze-oci";
+    readOnly = false;
+    namespace = {
+      active = "apps";
+      favorites = [
+        "all"
+        "databases"
+      ];
+    };
+    view = {
+      active = "pods";
+    };
+  };
+
   agrosmartEks = {
     cluster = "agrosmart-eks";
     readOnly = false;

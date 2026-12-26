@@ -30,13 +30,6 @@
       "header": "Slack"
     },
     {
-      "name": "discord",
-      "order": 60,
-      "prefix": "  ",
-      "patterns": ["discord.", "(DC)"],
-      "header": "Discord"
-    },
-    {
       "name": "whatsapp",
       "order": 40,
       "prefix": "  ",

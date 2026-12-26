@@ -645,13 +645,13 @@ class TestShippedConfig(unittest.TestCase):
     def setUp(self):
         self.config = bufcat.load_config(bufcat._bundled_config_path(), lambda m: self.fail(m))
 
-    def test_four_sections_in_order(self):
+    def test_three_sections_in_order(self):
         headers = [
             (c["order"], c["header"]) for c in self.config["categories"] if "header" in c
         ]
         self.assertEqual(
             [h for _, h in sorted(headers)],
-            ["The Mel Dynamics Corp.", "WhatsApp", "Slack", "Discord"],
+            ["The Mel Dynamics Corp.", "WhatsApp", "Slack"],
         )
 
     def test_rooms_route_to_sections(self):
@@ -663,7 +663,6 @@ class TestShippedConfig(unittest.TestCase):
 
         self.assertEqual(section("#Cibelle (WA)"), "WhatsApp")
         self.assertEqual(section("#general (SL)"), "Slack")
-        self.assertEqual(section("#agents (DC)"), "Discord")
         for name in ("Mel", "Luna", "Kira", "Ted", "Spike", "#CCTV", "#Homelab Alerts", "#Valoris · Agentes"):
             self.assertEqual(section(name), "The Mel Dynamics Corp.")
         # Untagged matrix rooms are WhatsApp groups; "Mel" must not catch look-alikes.

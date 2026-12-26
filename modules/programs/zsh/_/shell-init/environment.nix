@@ -31,7 +31,7 @@ in
       export BROWSER="brave"
     fi
     export SOPS_AGE_KEY_FILE="/var/lib/sops-nix/keys.txt"
-    export KUBECONFIG="$HOME/.kube/config"
+    export KUBECONFIG="$HOME/.kube/config:$HOME/.kube/oci.yaml"
     export RIPGREP_CONFIG_PATH="$HOME/.config/ripgrep/config"
     export CARGO_NET_OFFLINE="false"
 

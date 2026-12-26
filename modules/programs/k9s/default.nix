@@ -40,6 +40,10 @@ let
           path = yamlFmt.generate "homelab-config.yaml" { k9s = clusters.homelab; };
         }
         {
+          name = "clusters/ze-oci/ze-oci/config.yaml";
+          path = yamlFmt.generate "oci-config.yaml" { k9s = clusters.oci; };
+        }
+        {
           name = "clusters/agrosmart-eks/agrosmart-eks/config.yaml";
           path = yamlFmt.generate "eks-config.yaml" { k9s = clusters.agrosmartEks; };
         }
@@ -47,6 +51,14 @@ let
     in
     {
       imports = [ ./options.nix ];
+
+      # Kubeconfig of the Oracle k3s cluster (lab-oci-bk), reached over Tailscale.
+      # The shell adds it to KUBECONFIG next to ~/.kube/config.
+      sops.secrets.oci_kubeconfig = {
+        owner = cfg.username;
+        mode = "0600";
+        path = "${if pkgs.stdenv.hostPlatform.isDarwin then "/Users" else "/home"}/${cfg.username}/.kube/oci.yaml";
+      };
 
       jvf = {
         programs.k9s = {

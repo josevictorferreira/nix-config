@@ -71,10 +71,6 @@ let
           path = yaziPlugins.mount;
         }
         {
-          name = "restore.yazi";
-          path = yaziPlugins.restore;
-        }
-        {
           name = "smart-enter.yazi";
           path = yaziPlugins.smart-enter;
         }
@@ -1081,8 +1077,8 @@ let
         }
         {
           on = "R";
-          run = "plugin restore";
-          desc = "Restore from trash";
+          run = "plugin trash";
+          desc = "Open trash bin (restore/empty via open menu)";
         }
       ];
 
